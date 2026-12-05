@@ -1,0 +1,29 @@
+{
+  "name": "CE2Reformatter",
+  "bundle_version": "0.1.0",
+  "bundle_description": "Allows to reformat code in GM CE2 editor.",
+  "required": false,
+  "feature_flag": null,
+  "plugins": [
+    {
+      "plugin_name": "CE2Reformatter",
+      "localised_name": "CE2 Code Reformatter",
+      "plugin_version": "0.1.0",
+      "type": "System",
+      "plugin_data": null,
+      "description": "Allows to reformat code in GM CE2 editor.",
+      "required_assemblies": [
+        {
+          "assembly_name": "CE2Reformatter",
+          "version": "0.1.0",
+          "path": "CE2Reformatter.dll",
+          "checksum": "1jgvRPKyy8mCaZPYkf4FipOjeE8UL0FOtrogc2sW3Bs="
+        }
+      ],
+      "dependencies": []
+    }
+  ],
+  "author": "gmclan.org",
+  "signature": "c2bAMgVPVNcvQl2zEP9NCI29TbMjBrYTfz8Nia\u002Bre8/hD6X6VBEZays9jPVBN15bHsg/ypVK/w/oLHc\u002B\u002BGuUtzd2w\u002BS9ZcF5S3YcqvLCG3xAuXP6w5XULNsfj72gORRZhK6v\u002B69/w9AFN/M4ZRTZYuJQuR0586d8YngqUaXNrEvm9\u002BIi/luxcH9RRovVstPYJzrsRErhgvfxG7x4TkU4wEbTFI7Z2/BPTDTFHQJbLQp/q1reFR8VR4GmmoaEN2y5N\u002Bhiuw37pWWLw5LlXtvK7tuDvjm977pZ\u002BoVy\u002BRkS5mMMFf4Nlm/iarqRYrGMvQIv8u6mA6Vcp/GRIthgJXT67Q==",
+  "verify": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAoDrtm/jwkjezfkaVoALFwPlnEjO\u002BCuKex9NvPK8EKHQMBLU2WlrGvUF946O4rlX8hVnDCqCISNe6zQDC06WfhQ3FjV8fdNlGY9EIHm8cpiIkShLwOTP6Quhb2D4QBOvIzBOKDs4vRLNkNkRYYfWfKJrdHLgT6a\u002Bt\u002By4xKraCjSKzQ1SE99Z7x\u002BT/0YnFQmi4Ns4lcjF99OkYrGONlFnRFhztdZ6FITsNKc09bFRrX2eEk5CtPLU6TCfsGNOR0BwJcwnxPrNjBepHS2/M2ynVuOy84EYZJqkU1yW\u002BKFCy8lncJL36aG4unMClLID4uWDZxTFZN\u002BwUvS5FJ4BRQs1V/QIDAQAB"
+}

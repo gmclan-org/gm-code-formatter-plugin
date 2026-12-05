@@ -1,0 +1,18 @@
+{
+  "name": "@gmclan-org/gm-code-formatter-plugin",
+  "version": "0.1.0",
+  "description": "Allows to reformat code in GM CE2 editor.",
+  "keywords": [],
+  "author": "gmclan.org",
+  "license": "MIT",
+  "gm": {
+    "destination": "gmclan-org/gm-code-formatter-plugin",
+    "displayName": "CE2 Code Reformatter",
+    "shortDescription": "Allows to reformat code in GM CE2 editor.",
+    "notifyOfUpdates": true
+  },
+  "files": [
+    "CE2Reformatter.dll",
+    "CE2Reformatter.gmplugin"
+  ]
+}

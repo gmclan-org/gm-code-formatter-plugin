@@ -1,25 +1,90 @@
-# CE2 Code Reformatter
+# CE2 Code Reformatter — plugin for the GameMaker IDE
 
-Allows to reformat code in GM CE2 editor.
+> [!TIP]
+> If you like this plugin, please consider donating - the money goes into the non-commercial website gmclan.org.
+>
+> [![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/gnysek)
+> [![Buy me a coffee](https://img.shields.io/badge/%E2%98%95%20Buy%20me%20a%20coffee%20-%20buycoffe.to-FFDD00?style=for-the-badge)](https://buycoffee.to/gnysek)
 
-A plugin for the **GameMaker LTS 2026 IDE** by gmclan.org.
+A code reformatter for **Code Editor 2** in the **GameMaker LTS 2026 IDE**. Made by [gmclan.org](https://github.com/gmclan-org).
 
-## Install
+![Expand to lines](images/expand-to-lines-before.png)
 
-### Option A: manual (no GMPM needed)
+> [!IMPORTANT]
+> This is an unofficial plugin. It is not affiliated with or endorsed by YoYo Games. If you hit a problem, disable the plugin first and report it to YoYo Games only if it still happens without it.
 
-1. Download the latest release and unzip/clone this repo - the `build\` folder has `CE2Reformatter.dll` + `CE2Reformatter.gmplugin` next to the installer.
-2. Run `build\manual-install.ps1` (PowerShell): `powershell -ExecutionPolicy Bypass -File build\manual-install.ps1`
-3. Launch GameMaker LTS 2026.
+## Contents
 
-### Option B: GMPM (GameMaker Project Manager)
+- [What does it add?](#what-does-it-add)
+- [Usage](#usage)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Uninstalling](#uninstalling)
+- [Features in detail](FEATURES.md)
+- [Bug reports](#bug-reports)
+- [Changelog](CHANGELOG.md)
 
-TODO once this plugin is registered with a package source - see the release's `build\package\` folder / `.tgz` asset.
+## What does it add?
 
-## Uninstall
+_Screenshots and a description of every option are in [FEATURES.md](FEATURES.md)._
 
-Run `build\manual-uninstall.ps1`: `powershell -ExecutionPolicy Bypass -File build\manual-uninstall.ps1`
+**Code Editor 2**
 
-## Changelog
+- **Reformat document or selection** _(`Ctrl+Alt+F`, or the editor's context menu)_ — rewrites the code according to your settings.
+- **Code actions** _(`Alt+Enter`)_ — reformat, expand, collapse or align the struct or array under the caret, and expand or collapse arguments and parameters.
+- **Reformat on save and build** _(optional, off by default)_ — reformats changed, open code right before the project is saved.
+- **`@formatter off` / `on`** — comments which protect your own layout.
 
-See [CHANGELOG.md](CHANGELOG.md).
+**Preferences** _(File > Preferences > Code Editor 2 > Reformatter)_
+
+- [**General**](FEATURES.md#general) — reformat on save, missing `( )` around conditions, alignment of `=`.
+- [**Tabs & Indents**](FEATURES.md#tabs--indents) — tabs or spaces, reindenting by nesting, brace style.
+- [**Spaces**](FEATURES.md#spaces) — spaces around operators, commas and brackets, blank lines.
+- [**Functions**](FEATURES.md#functions) — wrapping and layout of definitions and calls.
+- [**Switch**](FEATURES.md#switch) — indents of `case`, one-line cases, placement of `break`.
+- [**Structs & Arrays**](FEATURES.md#structs--arrays) — multiline and one-line literals, trailing commas, field alignment.
+
+Every tab shows a preview of a code sample, which follows your choices.
+
+## Usage
+
+| Action | How |
+| --- | --- |
+| Reformat the selection, or the whole document without one | `Ctrl+Alt+F`, or **Reformat code** in the context menu |
+| Show actions for the code under the caret | `Alt+Enter` |
+| Open the settings | **Code Reformatter settings...** in the Edit menu shown while a code editor has focus |
+
+Both hotkeys can be rebound in GameMaker's keyboard shortcut preferences.
+
+Code which does not parse (has syntax errors) is left unchanged. A reformat is a single undo step.
+
+## Requirements
+
+- Windows
+- [GMPM](https://gmpm.gmclan.org/)
+- **GameMaker LTS 2026** IDE, with Code Editor 2 enabled
+
+## Installation
+
+The plugin is installed with GMPM (GameMaker's Package Manager).
+
+**If you haven't added the gmclan.org package source yet**
+
+1. In GameMaker click `Tools > Package Manager`.
+2. Click `Manage Package sources`.
+3. Click `Add`, set **Name** to `gmclan.org` (any name works) and **URL** to `https://gmpm.gmclan.org/`, leave the other fields as they are and click `Apply`.
+
+**Install the plugin**
+
+4. Find **CE2 Code Reformatter** in the plugin list of the gmclan.org source and click `Install`, or `Update` when a newer version is out.
+5. Restart the IDE.
+
+GMPM is still in beta, so it is worth checking for updates by hand from time to time.
+
+## Uninstalling
+
+Click `Uninstall` in GMPM and restart the IDE.
+
+## Bug reports
+
+Please use the Issues page of this repository. A short code sample, the result you got and the result you expected help the most.
