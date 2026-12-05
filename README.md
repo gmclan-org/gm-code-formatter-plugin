@@ -13,6 +13,9 @@ A code reformatter for **Code Editor 2** in the **GameMaker LTS 2026 IDE**. Made
 > [!IMPORTANT]
 > This is an unofficial plugin. It is not affiliated with or endorsed by YoYo Games. If you hit a problem, disable the plugin first and report it to YoYo Games only if it still happens without it.
 
+> [!IMPORTANT]
+> Transparency notice: this plugin was made with help of AI, but QA is always made by human.
+
 ## Contents
 
 - [What does it add?](#what-does-it-add)
