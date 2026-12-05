@@ -60,8 +60,6 @@ Code which does not parse (has syntax errors) is left unchanged. A reformat is a
 
 ## Requirements
 
-- Windows
-- [GMPM](https://gmpm.gmclan.org/)
 - **GameMaker LTS 2026** IDE, with Code Editor 2 enabled
 
 ## Installation
@@ -87,4 +85,4 @@ Click `Uninstall` in GMPM and restart the IDE.
 
 ## Bug reports
 
-Please use the Issues page of this repository. A short code sample, the result you got and the result you expected help the most.
+Please use the [Issues page](https://github.com/gmclan-org/gm-code-formatter-plugin/issues) of this repository. A short code sample, the result you got and the result you expected help the most.
