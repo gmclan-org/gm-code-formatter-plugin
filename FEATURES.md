@@ -7,17 +7,18 @@
 - [Reformatting](#reformatting)
 - [Code actions](#code-actions)
 - [Keeping your own layout](#keeping-your-own-layout)
+- [Code Editor 1](#code-editor-1)
 - Preferences: [General](#general) · [Tabs & Indents](#tabs--indents) · [Spaces](#spaces) · [Functions](#functions) · [Switch](#switch) · [Structs & Arrays](#structs--arrays)
 
 ## Reformatting
 
-Press `Ctrl+Alt+F` or choose **Reformat code** from the editor's context menu. With a selection only the selected code is reformatted, otherwise the whole document. The result can be reverted with a single undo.
+Press `Ctrl+Alt+F` or choose **Reformat code** from the editor's context menu (in both Code Editor 2 and Code Editor 1). With a selection only the selected code is reformatted, otherwise the whole document. The result can be reverted with a single undo.
 
 Code with syntax errors is left unchanged. Macro lines and the insides of template strings are protected from changes which could alter their meaning.
 
 ## Code actions
 
-Press `Alt+Enter` in a code editor. The first action is preselected, so `Alt+Enter`, `Enter` runs it. What is offered depends on the place of the caret:
+Press `Alt+Enter` in a Code Editor 2 editor (`Ctrl+Alt+Q` in Code Editor 1). The first action is preselected, so `Alt+Enter`, `Enter` runs it. What is offered depends on the place of the caret:
 
 | Action | Offered |
 | --- | --- |
@@ -67,9 +68,25 @@ var m = [
 
 `//` comments work too. Without the closing line the protection lasts to the end of the file. `Alt+Enter` actions on a specific literal or call still work inside such a block.
 
+## Code Editor 1
+
+The plugin works with the older Code Editor 1 too, when Code Editor 2 is switched off (the **Enabled** option of Code Editor 2 in the preferences; restart the IDE after changing it). The formatting is the same; what differs is how you reach it:
+
+| | Code Editor 2 | Code Editor 1 |
+| --- | --- | --- |
+| Reformat | `Ctrl+Alt+F`, context menu | `Ctrl+Alt+F`, context menu |
+| Code actions | `Alt+Enter` | `Ctrl+Alt+Q` (Code Editor 1 does not pass a bare `Alt+key` to plugins) |
+| Options page | File > Preferences > Code Editor 2 > Reformatter | File > Preferences > Text Editors > Reformatter (Beta) |
+| Tab type, tab size, auto indent | Code Editor 2's settings | Code Editor 1's settings (`Keep tabs`, `Tab size`, `Match indent on new lines`, `Auto indent after curly brace`) |
+| Preview | Code Editor 2 editor | Code Editor 1 editor, whitespace shown faintly |
+
+The same options are used by both editors, they are stored apart from the editor's own settings. Indentation is always taken from the editor in use, so a file is indented the way that editor is set up.
+
+![General, with Code Editor 1](images/general-ce1.png)
+
 ## Preferences
 
-Open **File > Preferences > Code Editor 2 > Reformatter**, or **Code Reformatter settings...** in the Edit menu shown while a code editor has focus. Changes are saved with **OK** or **Apply**.
+Open **File > Preferences > Code Editor 2 > Reformatter** (with Code Editor 1: **Text Editors > Reformatter (Beta)**), or **Code Reformatter settings...** in the Edit menu shown while a Code Editor 2 editor has focus. Changes are saved with **OK** or **Apply**.
 
 The preview on the right is a sample which follows your choices.
 
@@ -89,7 +106,7 @@ The preview on the right is a sample which follows your choices.
 
 ![Tabs & Indents](images/tabs-indents.png)
 
-Options marked with `*` are Code Editor 2's own settings: they also apply while you type.
+Options marked with `*` are the editor's own settings (Code Editor 2's, or Code Editor 1's when that is in use): they also apply while you type.
 
 | Option | Default | What it does |
 | --- | --- | --- |
@@ -99,7 +116,8 @@ Options marked with `*` are Code Editor 2's own settings: they also apply while 
 | Auto indent on Enter * | — | None, Keep, Braces or Full. |
 | Auto insert braces * | — | Code Editor 2's automatic braces. |
 | Convert indents to Tab type on reformat | off | Rewrites existing indents as tabs or spaces. |
-| Reindent by nesting | off | Gives every line the indent its nesting calls for. |
+| Reindent by nesting | on | Gives every line the indent its nesting calls for. |
+| Extra indent for all code | None | Keeps one level of indent for the whole code: In object events (files in `objects/<name>/`, scripts stay at the left edge) or In every file. Needs **Reindent by nesting**. |
 | Opening `{` | Keep | Keep, Same line or Next line, for multiline blocks. |
 | else, catch, finally on a new line | off | Available when a brace position other than Keep is chosen. |
 
@@ -138,6 +156,7 @@ Options marked with `*` are Code Editor 2's own settings: they also apply while 
 | Space between commas of skipped arguments | off | `a, , b` instead of `a,, b`. |
 | Space before `(` in calls and definitions | off | |
 | Min. blank lines around functions | on, 1 | Applies to named functions. |
+| JSDoc comments: Tag, {Type}, name | Keep | Spacing in a group of `///` lines (a group ends at an empty line or a line of code). **One space** puts a single space between the tag, `{Type}`, name and description. **Align in group** lines these up in columns. Lines inside `@formatter off` are left alone. |
 
 Definitions and calls are set up separately:
 
@@ -178,5 +197,6 @@ Definitions and calls are set up separately:
 | Don't expand short literals | off | One-line literals stay on one line while the line fits the limit. |
 | Auto-collapse short literals | off | Also joins multiline literals which fit on one line. |
 | Max line length for short literals | 80 | Used by the two options above; 0 means no limit. |
+| Nested literals | Keep on one line | What happens to one-line literals inside a literal which is being expanded: **Keep on one line**, **Expand if too long** (only those which do not fit the limit above) or **Always expand**. |
 
 Literals containing comments which cannot be kept on one line, or functions, are not collapsed.
