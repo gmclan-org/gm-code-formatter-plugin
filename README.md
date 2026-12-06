@@ -1,4 +1,4 @@
-# CE2 Code Reformatter — plugin for the GameMaker IDE
+# GM Code Reformatter — plugin for the GameMaker IDE
 
 > [!TIP]
 > If you like this plugin, please consider donating - the money goes into the non-commercial website gmclan.org.
@@ -79,7 +79,7 @@ The plugin is installed with GMPM (GameMaker's Package Manager).
 
 **Install the plugin**
 
-4. Find **CE2 Code Reformatter** in the plugin list of the gmclan.org source and click `Install`, or `Update` when a newer version is out.
+4. Find **GM Code Reformatter** in the plugin list of the gmclan.org source and click `Install`, or `Update` when a newer version is out.
 5. Restart the IDE.
 
 GMPM is still in beta, so it is worth checking for updates by hand from time to time.
