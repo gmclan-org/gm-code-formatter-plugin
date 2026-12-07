@@ -45,7 +45,7 @@ _Screenshots and a description of every option are in [FEATURES.md](FEATURES.md)
 
 **Preferences** _(File > Preferences > Code Editor 2 > Reformatter, or File > Preferences > Text Editors > Reformatter (Beta) with Code Editor 1)_
 
-- [**General**](FEATURES.md#general) — reformat on save, missing `( )` around conditions, alignment of `=`.
+- [**General**](FEATURES.md#general) — reformat on save, missing `( )` around conditions, alignment of `=`, empty lines at the start and end of a file.
 - [**Tabs & Indents**](FEATURES.md#tabs--indents) — tabs or spaces, reindenting by nesting, brace style.
 - [**Spaces**](FEATURES.md#spaces) — spaces around operators, commas and brackets, blank lines.
 - [**Functions**](FEATURES.md#functions) — wrapping and layout of definitions and calls, spacing of `///` JSDoc tags.

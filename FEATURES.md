@@ -109,6 +109,9 @@ The preview on the right is a sample which follows your choices.
 | Align `=` in var declarations | off | Lines up `=` in consecutive `var`, `static` and `globalvar` lines. |
 | Align `=` in assignments | off | The same for consecutive assignments. |
 | Align `=` in parameter defaults | off | The same for default values of parameters written one per line. |
+| Newline at end of file | Keep | Keep, Add (exactly one) or Remove. Only when the whole document is reformatted; left alone if it ends inside `@formatter off`. |
+| Empty lines before code | off | Exactly this many empty lines above the code (default number 0). Off keeps them. Whole document only. |
+| Empty lines after code | off | The same below the code. Above 0 it overrides **Newline at end of file**; with 0 that option still applies. |
 
 ## Tabs & Indents
 
@@ -129,7 +132,7 @@ Options marked with `*` are the editor's own settings (Code Editor 2's, or Code 
 | Auto insert braces * | — | Code Editor 2 only: automatic braces. |
 | Convert indents to Tab type on reformat | off | Rewrites existing indents as tabs or spaces. |
 | Reindent by nesting | on | Gives every line the indent its nesting calls for. |
-| Extra indent for all code | None | Keeps one level of indent for the whole code: In object events (files in `objects/<name>/`, scripts stay at the left edge) or In every file. Needs **Reindent by nesting**. |
+| Extra indent for all code | None | Keeps one level of indent for the whole code: In object and room code (object events, room and instance creation code), In scripts, or In every file. Needs **Reindent by nesting**. |
 | Opening `{` | Keep | Keep, Same line or Next line, for multiline blocks. |
 | else, catch, finally on a new line | off | Available when a brace position other than Keep is chosen. |
 

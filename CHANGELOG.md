@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.4.0 - 2026-12-07
+
+- New option "Newline at end of file" (General): Keep (default), Add or Remove. Applies when the whole document is reformatted.
+- New options "Empty lines before code" and "Empty lines after code" (General), off by default: a whole reformatted document gets exactly that many. Above 0, the "after" number takes the place of "Newline at end of file".
+- "Extra indent for all code" (Tabs & Indents) has a new choice "In scripts". "In object events" is now "In object and room code" and also covers the creation code of rooms and instances.
+
 ## v0.3.0 - 2026-12-07
 
 - New option "Convert = to == in conditions (experimental)" (General), off by default: `=` and `:=` used as a comparison in `if`, `while`, `until`, `switch`, `with` and `repeat` become `==`.
