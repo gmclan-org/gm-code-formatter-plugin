@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.3.0 - 2026-12-07
+
+- New option "Convert = to == in conditions (experimental)" (General), off by default: `=` and `:=` used as a comparison in `if`, `while`, `until`, `switch`, `with` and `repeat` become `==`.
+- "Space after ; in for-loops" now affects only the semicolons of a `for` header. It no longer adds a space in `;}` of a one-line block such as `with (a) {x = 1;}`.
+- New option "Spaces inside { } in one-line blocks" (Spaces tab), off by default: `{x = 1;}` or `{ x = 1; }`. Extra spaces inside the braces are removed either way, so with the default `{ return; }` now becomes `{return;}`.
+- The preview samples on the General and Spaces tabs show more of their options.
+
 ## v0.2.0 - 2026-12-06
 
 - Code Editor 1 support (used when Code Editor 2 is off): Ctrl+Alt+F reformat, code actions on Ctrl+Alt+Q (Code Editor 1 does not pass a bare Alt+Enter to plugins), reformat on save. Indentation comes from the Code Editor 1 settings.

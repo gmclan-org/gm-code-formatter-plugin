@@ -1,6 +1,6 @@
 {
   "name": "CE2Reformatter",
-  "bundle_version": "0.2.0",
+  "bundle_version": "0.3.0",
   "bundle_description": "Allows to reformat code in GM CE2 editor.",
   "required": false,
   "feature_flag": null,
@@ -8,22 +8,22 @@
     {
       "plugin_name": "CE2Reformatter",
       "localised_name": "CE2 Code Reformatter",
-      "plugin_version": "0.2.0",
+      "plugin_version": "0.3.0",
       "type": "System",
       "plugin_data": null,
       "description": "Allows to reformat code in GM CE2 editor.",
       "required_assemblies": [
         {
           "assembly_name": "CE2Reformatter",
-          "version": "0.2.0",
+          "version": "0.3.0",
           "path": "CE2Reformatter.dll",
-          "checksum": "rYWRIgAP/q131nMFqjfk0uCgUE9jG3I2wUK3\u002BfV9cdc="
+          "checksum": "gkSTLHjMmFn\u002BF6JvhrcJ5f6L8JA8UkxZ98k0q0qNX3s="
         }
       ],
       "dependencies": []
     }
   ],
   "author": "gmclan.org",
-  "signature": "yiTouTZyjqxk\u002BdnCWG\u002BH1LDNZc4fb\u002BjvAt2PZeRAhk6rZ0vGKDrPXxmov0eUzwMERPa/xiVMPLs6\u002BYwH1wYkKncGZYp2BRz3XNuLsB1O0XgSRop9SaGrRXTJo1uLnWVjEdrx3sjK\u002BxWMIERHbe/hDMyieg/hamyCLCZPGveKFjEiLjzQHSD32LviLlslkU2OJNVEg5kqtFJ9Ht\u002BDDDyyg5To9NMwj05o214CytVOdspypFYNEu5G/RWswkL7MHuaJ1rAxrsFKoRCX8CFwfxXoTAQYeozWCu5W\u002Belr6s8gmc2a/v3IIGlzx8TMRxZjezFjIlvuvmp8SdH9ChmD2NpUQ==",
-  "verify": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA8u4cJ3eY246mOuE6UcOLBP2JuF3tXLOX1qwwPIvP/Il8P9CU0AxmryXLs/Yla/c87lg25ot6kPxb\u002B/Z2kTo2Po2wSGly8kmbpLw4w4zCJ6xM1u0lQIZ1HykwS5PmnnHETInStLcTs\u002BgxEqEbrlh\u002B2wdiXFzrZklHtMeO8Afwcizl7wQWQ0qEpdEuTB\u002BbgIPbGjoTJ5Gk5wAr2K3\u002BU5OZwXPXBaPFcFWUwJn/wg9V7zZcKGnKG9pX1JVq2bpB8zyfZln/ae3eqokW4aDWkz77qGtOhQthSpuc9NdX5qBzgdI6ll6QJJLBVW5YQ3eFyT2zleyTseZJDmFng/96o1Q\u002B3QIDAQAB"
+  "signature": "LmRYrr9T8G19FP3vawD/uM4EF3lOclLqd0FyZJPHCGUC9Xk5qxODfB7OMYyxoE0P7xLxh3gkP9N8UybTHGc6i5WXELwdGaRbjojo0thOPTtYQ9D2OBCWL4n2K7l1zC649arjF/L7nv9lastry5WuYFlHqbgvD5UxXCdjjg\u002BjdTDaijTl8hizWuOoVplGGa3SphHbmjm6q/b9EDndYN9f9DGUwLcC1iTnVqmcesrGY/7zkSSRm9514EQcO6NyFZs\u002BILP60rQGu8lEGD6VLv8GIb5DgOPlrvqCoEfruNsswC3Q/L/e4BNRj29BB4qxMc9Z30A32DT4kaJ6p23hbS/cPA==",
+  "verify": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA4fSMfqgVn\u002BX7y2qDNBHJ0/EaHX1MtRxXdyvtzH24to2H89r1uZZOlDcPLcALyEp6iBk6blx1gxp3UPtkM2cv40m8ledmVOO85BTu0eb4dQE\u002Bfyw81GdX/adLgAMlbUffhyg3syUzplUl3XwnjxM2BsyKMku3LxMpG02KDztvScyR2dudYzGn/qcZeGcOnT/6g/YZLMLWa1Wy9qWvk/u7pX9\u002B0o8Eb63NBZLY\u002Bx/Bv3XWVs3aPSUv\u002BxVnNiZioB7HtBTSJ0mK5U4PMZvQ/Q4DFzuadrYFLcTnZ8aC1Ir6/tbUmF/cgFu/PdyAJJepdixftSMQVxcM/UUNFjiiCUVxZQIDAQAB"
 }

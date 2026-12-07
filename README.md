@@ -1,5 +1,7 @@
 # GM Code Reformatter — plugin for the GameMaker IDE
 
+![GM Code Reformatter](images/gm-reformatter-logo.png)
+
 > [!TIP]
 > If you like this plugin, please consider donating - the money goes into the non-commercial website gmclan.org.
 >
@@ -26,6 +28,7 @@ A code reformatter for **Code Editor 2** and the older **Code Editor 1** in the 
 - [Installation](#installation)
 - [Uninstalling](#uninstalling)
 - [Features in detail](FEATURES.md)
+- [Before and after examples](EXAMPLES.md)
 - [Bug reports](#bug-reports)
 - [Changelog](CHANGELOG.md)
 
