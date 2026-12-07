@@ -104,6 +104,7 @@ The preview on the right is a sample which follows your choices.
 | Option | Default | What it does |
 | --- | --- | --- |
 | Reformat changed scripts on save and build | off | Reformats changed, open code before the project is saved. Drag and Drop code actions are skipped. If you undo such a reformat and change nothing else, the next save leaves the code as it is. |
+| Add missing ; after return, exit, break, continue | off | `exit` becomes `exit;` when it ends its line or block. A `return` value has to end on the same line; one that is an array literal, or is or contains a struct or function, is left as written. |
 | Add missing ( ) around conditions | off | `if hp == 0` becomes `if (hp == 0)`. Also for `while`, `until`, `switch`, `with` and `repeat`. |
 | Convert `=` to `==` in conditions (experimental) | off | `if (hp = 0)` and `if (hp := 0)` become `if (hp == 0)`. In the same statements as above; assignments are not touched. |
 | Align `=` in var declarations | off | Lines up `=` in consecutive `var`, `static` and `globalvar` lines. |

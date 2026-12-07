@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.5.0 - 2026-12-07
+
+- New option "Add missing ; after return, exit, break, continue" (General), off by default. A `return` with a value gets one when the value ends on the same line (`return a + 1`, `return foo(x)`, `return arr[0]`), but not when it is or contains a struct or function, or is an array literal.
+- Fixed: with some options a second reformat could change the code again (nested calls, column alignment, short literals), and with "first argument on a new line" off the indent could grow every time. One reformat now gives the final layout.
+
 ## v0.4.0 - 2026-12-07
 
 - New option "Newline at end of file" (General): Keep (default), Add or Remove. Applies when the whole document is reformatted.

@@ -1,6 +1,6 @@
 {
   "name": "@gmclan-org/gm-code-formatter-plugin",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Allows to reformat code in GM CE2 editor.",
   "keywords": [],
   "author": "gmclan.org",
